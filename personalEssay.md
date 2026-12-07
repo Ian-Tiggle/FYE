@@ -1,3 +1,5 @@
+[Go home](index.md)
+# Personal Essay
 A year and a half ago, I was in the best shape I had ever been in.
 Playing basketball and staying active had helped me build a strong, athletic body. In high school, I was on the varsity basketball team. I was a partial starter, so I started some games and came off the bench in others. No matter what my role was, I tried to stay prepared and contribute whenever my coaches needed me. Basketball was an important part of my life, and being on a competitive team helped me develop discipline, teamwork, and confidence. I felt proud of my fitness and excited about what I could accomplish as an athlete. 
 
